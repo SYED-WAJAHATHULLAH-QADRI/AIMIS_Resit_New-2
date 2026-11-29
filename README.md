@@ -19,6 +19,9 @@ The notebook uses /content/AIMIS_Text_Audio_Evaluation.
 Copy the contents of project/ to that location to reuse saved data.
 Enter your Gemini API key through the notebook's hidden input.
 
+## Streamlit website link
+https://aimisresitnew-2-jz2zggsxpyiw5ptq9hjvr3.streamlit.app/
+
 ## Evaluation
 Task precision = TP / (TP + FP)
 Task recall = TP / (TP + FN)
